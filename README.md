@@ -10,6 +10,16 @@
   <img alt="Vite" src="https://img.shields.io/badge/Vite-7-646cff" />
   <img alt="Electron" src="https://img.shields.io/badge/Electron-45-2b2e3a" />
   <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20%7C%20Web-0ea5e9" />
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-4-38bdf8" />
+  <img alt="Inno Setup" src="https://img.shields.io/badge/Inno%20Setup-6-f97316" />
+  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-5.1-5391fe" />
+</p>
+
+<p>
+  <a href="https://github.com/rushbyte00/advanced-tauri-react-calculator/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/rushbyte00/advanced-tauri-react-calculator?color=8b5cf6" /></a>
+  <a href="https://github.com/rushbyte00/advanced-tauri-react-calculator/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/rushbyte00/advanced-tauri-react-calculator/actions/workflows/ci.yml/badge.svg" /></a>
+  <img alt="Last commit" src="https://img.shields.io/github/last-commit/rushbyte00/advanced-tauri-react-calculator" />
+  <img alt="Repo size" src="https://img.shields.io/github/repo-size/rushbyte00/advanced-tauri-react-calculator" />
 </p>
 
 SuperCalc Ultra is a fast, offline-first calculator that does more than four-function math.
@@ -28,6 +38,7 @@ keyboard-friendly interface.
 - [Features](#features)
 - [Screenshots](#screenshots)
 - [Tech stack](#tech-stack)
+- [Download](#download)
 - [Quick start](#quick-start)
 - [Desktop app (Electron)](#desktop-app-electron)
 - [Windows installer (Inno Setup)](#windows-installer-inno-setup)
@@ -37,6 +48,8 @@ keyboard-friendly interface.
 - [Verification and continuous integration](#verification-and-continuous-integration)
 - [Data and privacy](#data-and-privacy)
 - [Contributing](#contributing)
+- [Community and support](#community-and-support)
+- [Changelog](#changelog)
 - [License](#license)
 
 ## Features
@@ -108,6 +121,18 @@ can be recalled into the current expression.
 | Icons | Lucide React |
 | Desktop shell | Electron 45 |
 | Packaging | electron-builder (unpacked app) + Inno Setup 6 (installer) |
+
+## Download
+
+**[Download the Windows installer (v1.0.0)](https://github.com/rushbyte00/advanced-tauri-react-calculator/releases/latest/download/SuperCalc-Ultra-Setup-1.0.0.exe)**
+
+- Windows 10 or newer, x64 — installer is about 23 MB and needs administrator rights.
+- The setup is not code-signed yet, so SmartScreen may warn: choose **More info → Run anyway**.
+- SHA-256: `3D619AFAE98F2C18BE34FBC7D9EC4C3B254A8AA0C2CAE53BDDA8C93416142BF7`
+
+```powershell
+Get-FileHash .\SuperCalc-Ultra-Setup-1.0.0.exe -Algorithm SHA256
+```
 
 ## Quick start
 
@@ -213,6 +238,11 @@ installer/                 Inno Setup script
 scripts/                   Icon generation, Electron dev runner, installer helper
 docs/screenshots/          README screenshots
 .github/                   CI workflow, issue and PR templates
+CHANGELOG.md               Version history
+CONTRIBUTING.md            Contribution workflow and coding guidelines
+CODE_OF_CONDUCT.md         Community standards
+SECURITY.md                Vulnerability reporting policy
+SUPPORT.md                 Where to get help and troubleshooting
 ```
 
 ## Scripts
@@ -258,6 +288,21 @@ pull request:
    Tailwind utility classes).
 3. Run `npm run verify`.
 4. Describe the change and attach before/after screenshots for UI work.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full workflow and coding guidelines. Everyone
+taking part is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Community and support
+
+- **Questions and ideas:** [GitHub Discussions](https://github.com/rushbyte00/advanced-tauri-react-calculator/discussions)
+- **Bugs and feature requests:** the issue templates above
+- **Help and troubleshooting:** [SUPPORT.md](SUPPORT.md)
+- **Security reports:** [SECURITY.md](SECURITY.md) — never in public issues
+- **Release downloads:** [Releases](https://github.com/rushbyte00/advanced-tauri-react-calculator/releases)
+
+## Changelog
+
+Version history is documented in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
