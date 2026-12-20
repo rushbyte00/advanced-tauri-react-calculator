@@ -126,9 +126,9 @@ can be recalled into the current expression.
 
 **[Download the Windows installer (v1.0.0)](https://github.com/rushbyte00/advanced-tauri-react-calculator/releases/latest/download/SuperCalc-Ultra-Setup-1.0.0.exe)**
 
-- Windows 10 or newer, x64 — installer is about 23 MB and needs administrator rights.
+- Windows 10 or newer, x64 — installer is about 107 MB and needs administrator rights.
 - The setup is not code-signed yet, so SmartScreen may warn: choose **More info → Run anyway**.
-- SHA-256: `3D619AFAE98F2C18BE34FBC7D9EC4C3B254A8AA0C2CAE53BDDA8C93416142BF7`
+- SHA-256: `6CC547B146E83C072EC736539986927544D02BBA44B88577469E93C9B487152D`
 
 ```powershell
 Get-FileHash .\SuperCalc-Ultra-Setup-1.0.0.exe -Algorithm SHA256
